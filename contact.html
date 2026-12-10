@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contactez Hôtel Besançon Centre - Hôtel de Toulouse</title>
-    <meta name="description" content="Contactez l'équipe de l'Hôtel de Toulouse à Besançon pour toute question, réservation de groupe ou devis. Nous vous répondons rapidement." />
+    <meta name="description" content="Contactez l'équipe de l'Hôtel de Toulouse à Besançon pour toute question, réservation de groupe ou devis. Nous vous répondons rapidement. Écrivez-nous !" />
     <meta name="theme-color" content="#1d2c3d" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -18,8 +18,9 @@
             <span>Besançon</span>
           </span>
         </a>
-        <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-          <span></span>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">
+          <span aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
         </button>
         <nav class="nav" aria-label="Navigation principale">
           <a href="index.html">Accueil</a>
@@ -30,7 +31,9 @@
           <a href="acces.html">Accès</a>
           <a href="galerie-photos.html">Galerie Photos</a>
           <a href="contact.html">Contact</a>
-          <a href="contact.html" class="cta-button">Réserver !</a>
+          <a href="reservation.html">Réservation</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="reservation.html" class="cta-button">Réserver !</a>
         </nav>
       </div>
     </header>
@@ -100,13 +103,14 @@
               <li>Tel. : +33 (0)3 81 23 45 67</li>
               <li>Email : hello@hotel-detoulouse.fr</li>
             </ul>
-            <div class="list-block" style="margin-top: 1.5rem;">
+            <div class="list-block hours-card">
               <h3>Accueil téléphonique et horaires de réception</h3>
-              <p>Notre équipe est à votre écoute du lundi au dimanche, avec un accueil professionnel et bienveillant.</p>
+              <p>Notre équipe vous accueille et répond à vos appels tous les jours.</p>
+              <p class="hours"><strong>Lun–Dim</strong><span>7 h–22 h</span></p>
             </div>
-            <div class="list-block" style="margin-top: 1.5rem;">
+            <div class="list-block">
               <h3>Réservations professionnelles et privatisations</h3>
-              <p>Nous accompagnons également les clients qui souhaitent réserver un bloc de chambres, organiser un séminaire ou privatiser un espace événementiel.</p>
+              <p>Pour vos séminaires d'entreprise, nous organisons la réservation d'un <strong>bloc de chambres</strong> pour vos collaborateurs, en complément de la salle et des espaces événementiels.</p>
             </div>
           </aside>
         </div>
@@ -141,6 +145,7 @@
             <li><a href="acces.html">Accès &amp; Situation</a></li>
             <li><a href="galerie-photos.html">Galerie Photos</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="reservation.html">Réservation</a></li>
           </ul>
         </div>
         <div>

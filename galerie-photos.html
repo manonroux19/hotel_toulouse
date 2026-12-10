@@ -18,8 +18,9 @@
             <span>Besançon</span>
           </span>
         </a>
-        <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-          <span></span>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">
+          <span aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
         </button>
         <nav class="nav" aria-label="Navigation principale">
           <a href="index.html">Accueil</a>
@@ -30,7 +31,9 @@
           <a href="acces.html">Accès</a>
           <a href="galerie-photos.html">Galerie Photos</a>
           <a href="contact.html">Contact</a>
-          <a href="contact.html" class="cta-button">Réserver !</a>
+          <a href="reservation.html">Réservation</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="reservation.html" class="cta-button">Réserver !</a>
         </nav>
       </div>
     </header>
@@ -48,7 +51,7 @@
             <h1>Galerie photos de l'Hôtel de Toulouse à Besançon</h1>
             <p class="lead">Une sélection d'images qui évoque le charme de notre établissement, entre chambres accueillantes, jardin paisible, terrasse et espaces de réception.</p>
             <div class="cta-row">
-              <a href="contact.html" class="button">Réserver votre séjour</a>
+              <a href="reservation.html" class="button">Réserver votre séjour</a>
               <a href="reception-mariage.html" class="button secondary">Nos évènements</a>
             </div>
           </div>
@@ -59,28 +62,31 @@
         <div class="container">
           <div class="gallery-grid">
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80" alt="Aperçu en images des espaces de l'Hôtel de Toulouse à Besançon." />
-              <figcaption class="caption">Cour intérieure et ambiance de maison de charme.</figcaption>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Besan%C3%A7on%2C_la_rue_Morand.jpg/1280px-Besan%C3%A7on%2C_la_rue_Morand.jpg" alt="Façades anciennes de la rue Morand dans le centre historique de Besançon." />
+              <figcaption class="caption">L'architecture historique du centre-ville bisontin.</figcaption>
+              <small class="photo-credit">Photo : <a href="https://commons.wikimedia.org/wiki/File:Besan%C3%A7on,_la_rue_Morand.jpg" target="_blank" rel="noopener noreferrer">Wikipedro</a>, CC BY-SA 4.0.</small>
             </figure>
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80" alt="Jardin fleuri et terrasse de l'Hôtel de Toulouse." />
-              <figcaption class="caption">Le jardin et les terrasses fleuries.</figcaption>
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Botanical_Garden._Besan%C3%A7on%2C_d%C3%A9partement_du_Doubs%2C_France._-_panoramio.jpg/960px-Botanical_Garden._Besan%C3%A7on%2C_d%C3%A9partement_du_Doubs%2C_France._-_panoramio.jpg" alt="Allées végétalisées du jardin botanique de Besançon, illustration des espaces verts de la ville." />
+              <figcaption class="caption">Un jardin fleuri à Besançon, pour illustrer l'ambiance des espaces verts.</figcaption>
+              <small class="photo-credit">Photo : Maarten Sepp, <a href="https://commons.wikimedia.org/wiki/File:Botanical_Garden._Besan%C3%A7on,_d%C3%A9partement_du_Doubs,_France._-_panoramio.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.</small>
             </figure>
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe5fa?auto=format&fit=crop&w=900&q=80" alt="Chambre double confortable et élégante à l'Hôtel de Toulouse à Besançon." />
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Chambre double confortable et élégante pour un séjour à l'Hôtel de Toulouse à Besançon." />
               <figcaption class="caption">Une chambre douce, lumineuse et accueillante.</figcaption>
             </figure>
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=900&q=80" alt="Espace de séminaire et salle de réunion à l'Hôtel de Toulouse." />
-              <figcaption class="caption">Salles de réunion pour vos projets professionnels.</figcaption>
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Salle de réunion lumineuse aménagée pour un séminaire professionnel à Besançon." />
+              <figcaption class="caption">Une salle de réunion lumineuse pour vos projets professionnels.</figcaption>
             </figure>
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Voiture traction d'époque présentée dans la cour intérieure de l'hôtel." />
-              <figcaption class="caption">La cour intérieure et la voiture Traction d'époque.</figcaption>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Citro%C3%ABn_Traction_Avant_11B%2C_Bj._1938_%282008-06-28_Sp%29.JPG/960px-Citro%C3%ABn_Traction_Avant_11B%2C_Bj._1938_%282008-06-28_Sp%29.JPG" alt="Citroën Traction Avant 11B de 1938, modèle de voiture ancienne évoqué par la cour de l'hôtel." />
+              <figcaption class="caption">La Citroën Traction Avant, modèle emblématique des voitures anciennes.</figcaption>
+              <small class="photo-credit">Photo : <a href="https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Traction_Avant_11B,_Bj._1938_(2008-06-28_Sp).JPG" target="_blank" rel="noopener noreferrer">Lothar Spurzem</a>, CC BY-SA 2.0 DE.</small>
             </figure>
             <figure class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1468824357306-a439d58f4c00?auto=format&fit=crop&w=900&q=80" alt="Petit-déjeuner et salon de l'Hôtel de Toulouse." />
-              <figcaption class="caption">Espace petit-déjeuner et salons accueillants.</figcaption>
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Café et petit-déjeuner servis dans un espace convivial à Besançon." />
+              <figcaption class="caption">Un café pour bien commencer la journée à l'hôtel.</figcaption>
             </figure>
           </div>
         </div>
@@ -94,8 +100,8 @@
           <div class="feature-grid">
             <article class="feature-card">
               <div class="icon" aria-hidden="true">🏡</div>
-              <h3>La cour intérieure, la voiture Traction d'époque et le jardin</h3>
-              <p>Un cadre unique où le charme de la ville rencontre le confort moderne et l'élégance des intérieurs.</p>
+              <h3>La cour intérieure et le jardin</h3>
+              <p>Des espaces extérieurs propices à la détente, au calme et aux échanges au cœur de la ville.</p>
             </article>
             <article class="feature-card">
               <div class="icon" aria-hidden="true">☕</div>
@@ -104,7 +110,7 @@
             </article>
             <article class="feature-card">
               <div class="icon" aria-hidden="true">🛏️</div>
-              <h3>Coup d'œil sur nos 50 chambres et suites</h3>
+              <h3>Coup d'œil sur nos 50 chambres</h3>
               <p>Des intérieurs pensés pour le confort, avec une atmosphère douce et prestigieuse à l'image de l'établissement.</p>
             </article>
           </div>
@@ -112,21 +118,21 @@
       </section>
 
       <section class="section">
-        <div class="container split">
-          <div>
+        <div class="container">
+          <div class="section-head">
             <h2>Nos espaces événementiels et salles de réunion</h2>
-            <div class="list-block">
-              <p>Des lieux pratiques et élégants pour les rencontres d'entreprise, les présentations, les séminaires et les célébrations privées.</p>
-              <ul>
-                <li>2 salles modulables jusqu'à 20 personnes</li>
-                <li>Cour et jardin pour les cocktails et cocktails d'accueil</li>
-                <li>Équipements multimédias et Wi‑Fi dédié</li>
-              </ul>
-            </div>
+            <p>Des espaces pratiques pour les rencontres d'entreprise, les séminaires et les célébrations privées.</p>
           </div>
-          <figure>
-            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Équipe réunie dans une salle de réception et de séminaire." />
-          </figure>
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Salle de séminaire lumineuse avec tables de réunion et sièges à Besançon." />
+              <figcaption class="caption">Salle de séminaire préparée pour le travail en équipe.</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Décoration de réception de mariage avec tables dressées et fleurs à Besançon." />
+              <figcaption class="caption">Décor de réception et de mariage dans une ambiance chaleureuse.</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
     </main>
@@ -159,6 +165,7 @@
             <li><a href="acces.html">Accès &amp; Situation</a></li>
             <li><a href="galerie-photos.html">Galerie Photos</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="reservation.html">Réservation</a></li>
           </ul>
         </div>
         <div>

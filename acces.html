@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Accès Hôtel Besançon Centre - Hôtel de Toulouse</title>
+    <title>Accès Hôtel Besançon Centre - Hôtel 3 Étoiles à Besançon</title>
     <meta name="description" content="Rejoignez facilement notre hôtel à Besançon centre. Parking privé sur réservation, bornes de recharge et itinéraire. Préparez votre arrivée." />
     <meta name="theme-color" content="#1d2c3d" />
     <link rel="stylesheet" href="style.css" />
@@ -18,8 +18,9 @@
             <span>Besançon</span>
           </span>
         </a>
-        <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-          <span></span>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">
+          <span aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
         </button>
         <nav class="nav" aria-label="Navigation principale">
           <a href="index.html">Accueil</a>
@@ -30,7 +31,9 @@
           <a href="acces.html">Accès</a>
           <a href="galerie-photos.html">Galerie Photos</a>
           <a href="contact.html">Contact</a>
-          <a href="contact.html" class="cta-button">Réserver !</a>
+          <a href="reservation.html">Réservation</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="reservation.html" class="cta-button">Réserver !</a>
         </nav>
       </div>
     </header>
@@ -65,8 +68,11 @@
             </div>
           </div>
           <figure>
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80" alt="Parking privé et sécurisé de l'Hôtel de Toulouse au centre de Besançon." />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Besan%C3%A7on%2C_la_rue_Claude_Pouillet.jpg/1280px-Besan%C3%A7on%2C_la_rue_Claude_Pouillet.jpg" alt="Architecture de la rue Claude-Pouillet dans le centre-ville de Besançon." />
           </figure>
+        </div>
+        <div class="container">
+          <small class="photo-credit">Photo : <a href="https://commons.wikimedia.org/wiki/File:Besan%C3%A7on,_la_rue_Claude_Pouillet.jpg" target="_blank" rel="noopener noreferrer">Wikipedro</a>, CC BY-SA 4.0.</small>
         </div>
       </section>
 
@@ -129,6 +135,7 @@
             <li><a href="acces.html">Accès &amp; Situation</a></li>
             <li><a href="galerie-photos.html">Galerie Photos</a></li>
             <li><a href="contact.html">Contact</a></li>
+            <li><a href="reservation.html">Réservation</a></li>
           </ul>
         </div>
         <div>
