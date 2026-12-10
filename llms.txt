@@ -1,0 +1,17 @@
+# Hôtel de Toulouse - Besançon
+
+> Hôtel de charme 3 étoiles situé en plein centre-ville de Besançon (Franche-Comté). L'établissement propose 50 chambres réparties en 6 catégories, un espace jardin et terrasse, un parking privé sécurisé avec 2 bornes de recharge électrique, ainsi que 2 salles de séminaire modulables (jusqu'à 20 personnes).
+
+## Pages principales à explorer
+- [Accueil - Hôtel de charme 3 étoiles à Besançon](https://hotel-toulouse.com/) : Présentation générale de l'établissement, de son cadre historique (cour intérieure, jardin) et de ses prestations.
+- [Chambres et Suites](https://hotel-toulouse.com/chambres) : Détail des 50 chambres réparties en 6 catégories (Classique, Confort, Supérieure, Deluxe, Familiale) avec équipements modernes.
+- [Séminaires et Réunions](https://hotel-toulouse.com/seminaire) : Location de 2 salles de réunion équipées à la lumière du jour pour événements professionnels jusqu'à 20 participants.
+- [Réceptions et Mariages](https://hotel-toulouse.com/reception-mariage) : Privatisation de la cour intérieure, du jardin et des salons pour événements privés, cocktails et banquets.
+- [Tourisme et Activités à Besançon](https://hotel-toulouse.com/tourisme) : Guide des incontournables touristiques à proximité de l'hôtel (Citadelle de Besançon, fortifications Vauban, centre historique).
+- [Situation, Accès et Parking](https://hotel-toulouse.com/acces) : Itinéraires (voiture, gare Viotte, TGV), informations sur le parking privé sécurisé sur réservation et les 2 bornes de recharge électrique.
+- [Galerie Photos](https://hotel-toulouse.com/galerie-photos) : Aperçu visuel des chambres, de la cour intérieure, du jardin, de la terrasse et des espaces de réunion.
+- [Contact](https://hotel-toulouse.com/contact) : Coordonnées directes, horaires de réception et formulaire de demande d'information ou de devis.
+- [Réservation en ligne](https://hotel-toulouse.com/reservation) : Module de réservation directe de chambres et séjours au meilleur tarif.
+
+## Pages exclues (non stratégiques)
+- /mentions-legales (Mentions légales et informations administratives)
